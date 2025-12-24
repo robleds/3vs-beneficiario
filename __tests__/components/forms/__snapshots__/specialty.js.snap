@@ -1,0 +1,98 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Specialty Renderiza corretamente em forma aberta 1`] = `
+<div>
+  <div>
+    <select
+      onChange={[Function]}
+      placeholder="Área"
+      value="default"
+    >
+      <option
+        value="default"
+      >
+        Selecione a Área
+      </option>
+      <option
+        value="Cardiologia"
+      >
+        Cardiologia
+      </option>
+      <option
+        value="Fisioterapia"
+      >
+        Fisioterapia
+      </option>
+      <option
+        value="Nutrição"
+      >
+        Nutrição
+      </option>
+    </select>
+  </div>
+</div>
+`;
+
+exports[`Specialty Renderiza corretamente em forma aberta com especialidades 1`] = `
+<div>
+  <div>
+    <select
+      onChange={[Function]}
+      placeholder="Área"
+      value="default"
+    >
+      <option
+        value="default"
+      >
+        Selecione a Área
+      </option>
+      <option
+        value="Cardiologia"
+      >
+        Cardiologia
+      </option>
+      <option
+        value="Fisioterapia"
+      >
+        Fisioterapia
+      </option>
+      <option
+        value="Nutrição"
+      >
+        Nutrição
+      </option>
+    </select>
+  </div>
+  <div>
+    <select
+      onChange={[Function]}
+      placeholder="Especialidade"
+      value="default"
+    >
+      <option
+        value="default"
+      >
+        Selecione a Especialidade
+      </option>
+      <option
+        value="Eletrofisiologia"
+      >
+        Eletrofisiologia
+      </option>
+      <option
+        value="Bioquímica Cardíaco"
+      >
+        Bioquímica Cardíaco
+      </option>
+    </select>
+  </div>
+</div>
+`;
+
+exports[`Specialty Renderiza corretamente em forma fechada 1`] = `
+<span
+  className="resumo incompleto"
+>
+  Preenchimento incompleto
+</span>
+`;

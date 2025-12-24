@@ -1,0 +1,15 @@
+.Modal {
+    position: absolute;
+    z-index: 900;
+    background-color: white;
+    width: 90%;
+    border: 1px solid #ccc;
+    border-left: 10px solid #4cae4c;
+    box-shadow: 10px 10px 150px black;
+    padding: 16px;
+    left: 5%;
+    top: 60px;
+    box-sizing: border-box;
+    transition: all 0.3s ease-out;
+    margin-bottom: 30px;
+}

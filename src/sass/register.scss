@@ -1,0 +1,146 @@
+@import 'vars';
+
+#register {
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    // height: 100vh;
+
+    .checkbox, .radio {
+        position: absolute;
+        display: block;
+        margin-top: 0px;
+        margin-bottom: 0px;
+    }
+
+    .bg-register {
+        background-image: url('./../pages/auth/image/register-bg.jpg');
+        background-size: cover;
+        filter: opacity(.7);
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: -1;
+    }
+
+    #wrapper-form {
+        background-color: $color-white;
+        // width: 55%;
+        // min-height: 580px;
+        // height: 70vh;
+        margin: 0 auto;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        // width: 75vw;
+
+        .registerForm {
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap
+        }
+
+        .form-group {
+            padding-left: 5px;
+            padding-right: 5px;
+            margin-bottom: 15px;
+            width: 50%;
+        }
+
+        @media screen and (max-width:500px) {
+            .registerForm {
+                display: inline;
+            }
+
+            .form-group {
+                padding-left: 5px;
+                padding-right: 5px;
+                margin-bottom: 15px;
+                width: 100%;
+            }
+        }
+        
+        form {
+            display: flex;
+            flex-direction: column;
+            width:65%;
+            align-items: center;
+        }
+
+        .radioDiv {
+            width: 50%;
+        }
+    }
+
+    .icon-register {
+        width: 25%;
+    }
+
+    .form-register {
+        margin-top: 20px
+    }
+    
+    .title-register {
+        font-size: 38px;
+        color: #48535e;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    .text-register {
+        color: #8d9aae;
+        font-size: 16px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .button-register {
+        background-color: #48535e;
+        color: #fff;
+        margin-top: 30px;
+        margin-bottom: 20px;
+        width: 50%;
+    }
+
+    .forgot-password {
+        color: #8d9aae;
+        margin-top: 30px;
+    }
+
+    .help-block {
+        margin-top: 8px;
+        margin-bottom: 0;
+        text-align: center;
+        color: #ff0000;
+    }
+
+    .version-text {
+        color: #aab5c5;
+    }
+
+    @media (max-width: 767px) {
+        .container {
+            width: 100%;
+        }
+        #wrapper-form {
+            width: 100%;
+
+            form {
+                width: 90%;
+            }
+        }
+        .icon-register {
+            width: 35%;
+        }
+        .button-register {
+            width: 80%;
+        }
+    }
+}

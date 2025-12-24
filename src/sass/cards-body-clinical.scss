@@ -1,0 +1,31 @@
+.container-date-professionals {
+    overflow-x: auto;
+    white-space: nowrap;
+    margin-bottom: 20;
+    padding: 10px 0;
+    margin-bottom: 20px;
+
+    button {
+        background-color: #6c757d;
+        border-color: #6c757d;
+        margin-right: 10px;
+        color: #fff;
+
+        &:hover {
+            background-color: #5a6268;
+            border-color: #5a6268;
+        }
+
+        &.active,
+        &.active:focus,
+        &.active:active,
+        &.active:active:focus
+        &:focus,
+        &:active,
+        &:active:focus {
+            background-color: black;
+            border-color: black;
+            color: #fff;
+        }
+    }
+}

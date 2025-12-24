@@ -1,0 +1,149 @@
+@import 'cards-body-clinical';
+
+@font-face {
+    font-family: 'hospitalIcons';
+    src: url('./../fonts/Hospital_ICONS.ttf') format('truetype');
+    font-weight: 500;
+    font-style: normal;
+}
+
+// Diversas apresentações do Quicksand
+@font-face {
+    font-family: 'Quicksand';
+    src: url('./../fonts/Quicksand-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Quicksand';
+    src: url('./../fonts/Quicksand-Light.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Quicksand';
+    src: url('./../fonts/Quicksand-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+* {
+    font-family: 'Quicksand', sans-serif;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+.loader {
+    border: 3px solid #f3f3f300; /* Light grey */
+    border-top: 3px solid #555; /* Blue */
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    animation: spin 1s linear infinite;
+    display: inline-block;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+.arrow {
+    &:before {
+        content: "";
+        display: inline-block;
+        position: absolute;
+        vertical-align: middle;
+        margin-right: 10px;
+        width: 0;
+        height: 0;
+        border-left: 10px solid transparent;
+        border-right: 10px solid transparent;
+        border-bottom: 10px solid #33495f;
+        right: 3px;
+        top: -10px;
+    }
+}
+
+.btn-primary {
+    background-color: #271c6a;
+    border-color: #271c6a;
+    font-size: 12px;
+
+    &:hover {
+        border-color: #286090;
+    }
+}
+.btn-primary-light {
+    background-color: #3d7db1;
+    border-color: #3d7db1;
+    color: #fff;
+
+    &:hover {
+        background-color: #6590b8;
+        border-color: #6590b8;
+        color: #fff;
+    }
+
+    &[disabled],
+    &[disabled]:hover {
+        background-color: #337ab7;
+        border-color: #2e6da4;
+    }
+}
+
+.btn-primary-rounded {
+    border-color: #1165a6;
+    border-width: 2px;
+    border-radius: 50px;
+    font-size: 12px;
+    color: #1165a6;
+
+    &:hover {
+        border-color: #1165a6;
+        background-color: #1165a6;
+        color: #fff;
+    }
+}
+
+.modal.lightbox {
+    .modal-header {
+        position: absolute;
+        right: 0;
+        border-width: 0;
+
+        .close {
+            color: #fff;
+            opacity: 1;
+        }
+    }
+    .modal-content {
+        // padding: 20px;
+    }
+}
+
+.Toastify__toast {
+    font-size: 14px;
+    width: 180px;
+    height: 40px;
+    min-height: 40px;
+    padding-left: 13px;
+}
+
+.Toastify__toast-container.notification {
+    width: 180px;
+    height: 40px;
+}
+
+.Toastify__toast-container.notification .Toastify__progress-bar {
+    height: 3px;
+}
+
+.Toastify__toast--success {
+    background-color: #271c6a;
+}
+
+.Toastify__toast--error {
+    background-color: #be4747;
+}

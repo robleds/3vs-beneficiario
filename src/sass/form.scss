@@ -1,0 +1,61 @@
+.patient-row {
+    margin-bottom: 8px;
+
+    .panel-default {
+        border: none;
+        background-color: inherit;
+    }
+}
+
+.panel-body.patient-card {
+    padding: 5px;
+    padding-left: 10px;
+    padding-right: 10px;
+    background-color: #f1f2f4;
+    border-radius: 10px;
+    border: 1px solid #83cce0;
+
+    &:hover {
+        background-color: #cedce0;
+        cursor: pointer;
+    }
+
+    p {
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        overflow: hidden;
+        margin-bottom: 0;
+    }
+
+    .col-sm-9 {
+        padding: 0 15px 0 20px;
+    }
+}
+@media screen and (max-width:500px) {
+    .panel-body.patient-card {
+        padding: 5px;
+        padding: 5px;
+        display: inline-block;
+        left: -10px;
+        position: relative;
+        width: 250px;
+        overflow: scroll;
+        .col-sm-9 {
+            padding: 0 15px 0 0px;
+        }
+    }
+}
+.row.period-checks {
+    width: 500px; 
+    margin-top: 10px;
+    margin-left: auto;
+    margin-right: auto;
+
+    input[type=radio] {
+        margin-right: 5px;
+    }
+
+    label {
+        font-size: smaller;
+    }
+}

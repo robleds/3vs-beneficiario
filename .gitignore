@@ -1,0 +1,22 @@
+node_modules/
+*.DS_Store*
+.vscode
+package-lock.json
+coverage
+dist
+keys/
+
+# Credenciais e configurações sensíveis
+.env
+.env.local
+.env.*.local
+.env.*
+!.env.example
+serviceAccount.json
+google-services.json
+GoogleService-Info.plist
+*.pem
+*.key
+*.cert
+*.keystore
+!debug.keystore

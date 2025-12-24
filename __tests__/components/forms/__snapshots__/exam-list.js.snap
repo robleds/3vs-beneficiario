@@ -1,0 +1,73 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Exam List mount snap component wrapper 1`] = `
+Array [
+  <div
+    className="panel-heading"
+  >
+    <div
+      className="panel-title"
+    >
+      <a
+        aria-expanded={undefined}
+        className="collapsed"
+        href="#"
+        onClick={[Function]}
+        onKeyDown={[Function]}
+        role="button"
+      >
+        <div
+          className="media"
+        >
+          <div
+            className="media-left media-middle"
+          >
+            1
+          </div>
+          <div
+            className="media-body"
+          >
+            <h4
+              className="media-heading"
+            >
+              LISTA DE EXAMES
+            </h4>
+            <small>
+              Escolha seu exame na lista
+            </small>
+          </div>
+        </div>
+      </a>
+    </div>
+  </div>,
+  <div
+    aria-expanded={null}
+    className="panel-collapse collapse"
+  >
+    <div
+      className="panel-body"
+      style={
+        Object {
+          "color": "#646469",
+        }
+      }
+    >
+      <div
+        className="form-group"
+        style={
+          Object {
+            "marginBottom": 0,
+          }
+        }
+      >
+        <input
+          className="form-control form-control-lg search"
+          onChange={[Function]}
+          placeholder="Escolha no mapa ou aqui"
+        />
+      </div>
+      
+    </div>
+  </div>,
+]
+`;

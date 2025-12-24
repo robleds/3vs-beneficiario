@@ -1,0 +1,149 @@
+.Details {
+    color: #605e64;
+    padding-left: 0px !important;
+    .col-sm-12, .col-sm-6 {
+        padding-right: 0;
+        padding-left: 0;
+    }
+    h2, h3 {
+        margin-top: 0px;
+    }
+    .topCardLeft {
+        .cardTittle {
+            font-weight: bold;
+            font-family: 'Roboto';
+        }
+        p {
+            background-color: #eeeeed;
+            text-align: center;
+            width: 50%;
+            span {
+                font-weight: bolder;
+            }
+        }
+    }
+    .dadosCard {
+        .dadosCardImg {
+            width: 130px;
+            float: left;
+            margin-right: 10px;
+        }
+        .col-sm-2,.col-sm-10{
+            padding-right: 0;
+            padding-left: 0;
+        }   
+        p {
+            span{
+                font-weight: bolder;
+            }
+        }
+    }
+    .dadosCardBtn {
+        text-align: right;
+        .btn {
+            margin-right: 10px;
+            background-color: white;
+        }
+        .btn-success {
+            color: #4cae4c
+        }
+        .btn-primary {
+            color: #271c6a
+        }
+        .btn-danger {
+            color: #d43f3a
+        }
+        .fa-ellipsis-v {
+            font-weight: 900;
+            color: #31b1d4;
+            border: 1px solid #31b1d4;
+            padding: 9px 12px;
+            border-radius: 4px;
+            background-color: white;
+        }
+
+    }
+    .statusTitle {
+        text-align: right;
+        color: #00659e;
+        h2 {
+            font-weight: bolder; 
+            font-family: 'Roboto'; 
+            margin-bottom: 0px;
+        }
+    }
+    .statusPayment {
+        text-align: right;  
+        span {
+            font-weight: bolder; 
+            font-family: 'Roboto'; 
+        }
+    }
+
+}
+@media screen and (max-width:500px) {
+    .Details {
+        text-align: center;
+        .topCardLeft p {
+            width: 100%;
+        }
+        .statusTitle {
+            text-align: center;
+        }
+        .dadosCardBtn {
+            text-align: center;
+        }
+    }
+    .infoLocation {
+        text-align: center;
+    }
+}
+.preparation {
+    h3 {
+        color: #00659e;
+        font-weight: bolder;
+        font-family: 'Roboto';
+    }
+    hr {
+        margin-top: 10px;
+    }
+}
+
+.infoLocation {
+    
+    padding-left: 0px !important;
+    padding-bottom: 20px;
+    
+    h3 {
+        color: #00659e;
+        font-weight: bolder;
+        font-family: 'Roboto';
+    }
+    hr {
+        margin-top: 10px;
+    }
+    .col-sm-12, .col-sm-8 {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+    .btn-success {
+        color: #4cae4c;
+        background-color: white;
+        margin-top: 10px;
+    }  
+    p {
+        span{
+            font-weight: bolder;
+        }
+    }
+}
+        
+.fa-undo-alt  {
+    color: white;
+    background-color: #0099c6;
+    border-radius: 50%;
+    height: 30px;
+    width: 30px;
+    padding: 8px;
+}
+

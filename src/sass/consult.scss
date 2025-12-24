@@ -1,0 +1,284 @@
+#consult {
+    background-color: #f8f8f8;
+    color: #65656a;
+
+    .section-1 {
+        background-color: #1164a6;
+        color: #fff;
+        height: 166px;
+        display: flex;
+        align-items: center;
+
+        h1 {
+            font-weight: bold;
+            margin-top: 0;
+        }
+
+        h2 {
+            font-size: 13px;
+        }
+
+
+    }
+
+    .section-2 {
+        margin-bottom: 20px;
+
+        .container {
+            background-color: #fff;
+            margin-top: -20px;
+            padding: 40px 30px;
+            box-shadow: 0 0.625rem 1.25rem 0.375rem rgba(0,0,0,.05);
+
+            .glyphicon {
+                font-size: 25px;
+                text-align: center;
+                display: flex;
+                flex-direction: column;
+                color: #33a3dc;
+            }
+
+            .box-2 {
+                margin-top: 30px;
+            }
+
+            .col-3 {
+                text-align: right;
+
+                b a {color: #0275d8;}
+
+                .box-2 {
+                    margin-top: 45px;
+
+                    button {
+                        border-radius: 50px;
+                        color: #1165a6;
+                        border: 2px solid #1165a6;
+                        padding: 10px 25px;
+                        margin-left: 10px;
+
+                        &:hover {
+                            background-color: #1165a6;
+                            color: #fff;
+
+                            .glyphicon {color: #fff;}
+                        }
+                    }
+
+                    .btn-icon-options {
+                        position: relative;
+                        width: 44px;
+                        height: 44px;
+                        padding: 0;
+
+                        .glyphicon {
+                            position: absolute;
+                            color: #1165a6;
+                            top: 50%;
+                            left: 50%;
+                            transform: translate(-50%, -50%);
+                            font-size: 18px;
+                        }
+                    }
+                }
+            }
+        }
+
+        h2 {
+            margin-top: 0;
+        }
+
+        .date-consult {
+            color: #1164a6;
+        }
+    }
+
+    .section-3 {
+        > .container {
+            border-bottom: 1px solid #ddd;
+            padding: 20px;
+            cursor: pointer;
+        }
+
+        .wrapper-collapse {
+            background-color: #f2f2f2;
+
+            > .container {
+
+                .col-sm-11 {
+                    border-bottom: 1px solid #ddd;
+                    padding: 22px 0;
+
+                    p {
+                        margin-bottom: 0;
+                    }
+
+                    .col-sm-2 {
+                        padding-left: 0;
+                    }
+                }
+            }
+
+            ul {
+                padding: 0;
+                margin: 0;
+            }
+
+            .price-total {
+                color: #33a3dc;
+            }
+
+            .row-2 {
+                display: flex;
+                align-items: center;
+
+                .icon-header {
+                    margin-left: 0;
+                    margin-right: 15px;
+                    border: 2px solid #98989b;
+                    border-radius: 50px;
+                    padding: 4px;
+                    font-size: 22px;
+                    width: 44px;
+                    height: 44px;
+                    color: #98989b;
+
+                    &::before {
+                        position: absolute;
+                        top: 50%;
+                        left: 50%;
+                        transform: translate(-50%, -50%);
+                    }
+                }
+            }
+
+            button {
+                border-radius: 50px;
+                color: #1165a6;
+                border: 2px solid #1165a6;
+                padding: 10px 25px;
+                background-color: transparent;
+                margin-top: 20px;
+
+                &:hover {
+                    background-color: #1165a6;
+                    color: #fff;
+                }
+            }
+        }
+
+        .colapsed-header-content-title {
+            font-size: 24px;
+            color: #1164a6;
+            font-weight: 700;
+            margin-bottom: 0;
+        }
+
+        .colapsed-list-item-title-label {
+            color: #1164a6;
+        }
+
+        .icon-header {
+            font-size: 34px;
+            color: #37a3dd;
+            margin-left: 5px;
+        }
+
+        .col-sm-11 {
+            padding-left: 0;
+        }
+
+        .icon-arrow {
+            position: absolute;
+            right: 10px;
+            top: 50%;
+            transform: translate(0, -50%);
+            font-size: 20px;
+            color: #65656a;
+        }
+
+        .generate-ical {
+            display: inline-block;
+            padding: 10px 10px;
+            vertical-align: middle;
+            margin-top: 20px;
+            position: relative;
+            cursor: pointer;
+
+            .react-add-to-calendar__button {
+                border-radius: 50px;
+                color: #1165a6;
+                border: 2px solid #1165a6;
+                padding: 10px 25px;
+                background-color: transparent;
+            }
+
+            .react-add-to-calendar__dropdown {
+                position: absolute;
+                bottom: 40px;
+                background-color: #fff;
+                width: 88%;
+                padding: 0 10px;
+
+                ul {
+                    list-style: none;
+
+                    li {
+                        padding: 5px 0px;
+
+                        .fa {
+                            margin-right: 10px;
+                        }
+                    }
+                }
+            }
+
+            a {
+                text-decoration: none;
+            }
+
+        }
+    }
+}
+
+.wrapper-modal-cancel {
+    .modal-footer button {
+        border-radius: 50px;
+        color: #1165a6;
+        border: 2px solid #1165a6;
+        padding: 10px 25px;
+        background-color: transparent;
+        margin-top: 20px;
+
+        &:hover {
+            background-color: #1165a6;
+            border-color: #1165a6;
+            color: #fff;
+        }
+
+        &:nth-child(1) {
+            background-color: #1165a6;
+            color: #fff;
+
+            &:hover {
+                background-color: #065390;
+            }
+        }
+    }
+}
+
+.group-button-checkin {
+    padding-top: 30px;
+    padding-bottom: 10px;
+
+    button {
+        padding: 12px 55px;
+        margin: -22px 10px 0px 20px;
+    }
+
+    p {
+        font-style: italic;
+        display: inline-block;
+        color: #A1A1A1;
+    }
+}

@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Location Renderiza corretamente em forma aberta 1`] = `
+<div>
+  <div>
+    <input
+      maxLength="8"
+      onChange={[Function]}
+      placeholder="Digite seu CEP"
+      type="number"
+      value={undefined}
+    />
+  </div>
+  <div>
+    <button
+      onClick={[Function]}
+    >
+      Ou preencha seu endereço manualmente
+    </button>
+  </div>
+</div>
+`;
+
+exports[`Location Renderiza corretamente em forma fechada 1`] = `
+<span
+  className="resumo incompleto"
+>
+  Preenchimento incompleto
+</span>
+`;
+
+exports[`Location Renderiza corretamente em forma fechada com endereço 1`] = `
+<span
+  className="resumo"
+>
+  Avenida Paulista, 380
+</span>
+`;

@@ -1,0 +1,17 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Dashboard : Search Renderiza corretamente 1`] = `
+<form
+  className="form-search"
+>
+  <input
+    className="form-control"
+    onBlur={[Function]}
+    onChange={[Function]}
+    onFocus={[Function]}
+    placeholder="   Pesquisar"
+    type="text"
+  />
+  
+</form>
+`;

@@ -1,0 +1,435 @@
+#create-schedule,
+#create-schedule-exam {
+    background-color: #f3f3f2;
+
+    .consult-form-header {
+        background-color: #46a1cd;
+        padding: 10px 10px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #fff;
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        button {
+            background-color: transparent;
+            border: 1px solid #fff;
+            border-radius: 3px;
+            color: #fff;
+            font-weight: 700
+        }
+    }
+
+    .panel-heading {
+        padding: 20px 15px;
+        background-color: #f3f3f2 !important;
+
+        .media-left {
+            width: 49px;
+            height: 49px;
+            border: 1px solid #00a9d0;
+            position: absolute;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 0;
+            border-radius: 50px;
+            background-color: #f3f3f2;
+            margin-left: 10px;
+            z-index: 1;
+            font-weight: 700;
+            color: #009bca;
+            font-size: 26px;
+
+            img {
+                width: 24px;
+                height: auto;
+            }
+        }
+
+        .media-body {
+            display: block;
+            margin-left: 80px;
+            width: 230px;
+
+            small {
+                color: #33495f7f;
+                display: block;
+                white-space: nowrap;
+                overflow: hidden;
+                text-overflow: ellipsis;
+            }
+        }
+        
+        .media-heading {
+            color: #009bca;
+            font-size: 14px;
+            font-weight: 700;
+        }
+
+        a {
+            text-decoration: none;
+            z-index: 1;
+            position: relative;
+            display: block;
+        }
+    }
+    
+    .panel-collapse {
+        background-color: #f3f3f2;
+
+        > .panel-body {
+            padding: 15px 55px 15px 95px;
+            position: relative;
+        }
+        @media screen and (max-width:500px) {
+            > .panel-body {
+                padding: 15px 15px 15px 70px;
+                position: relative;
+            }
+        }
+    }
+    
+    .panel-group {
+        position: relative;
+        overflow: overlay;
+        // border-top: 1px solid #ddd;
+        // border-bottom: 1px solid #ddd;
+        max-height: calc(100vh - 158px);
+        padding-top: 20px;
+
+        .panel + .panel {margin-top: 0}
+
+        .panel-heading + .panel-collapse > .panel-body {
+            border-top: 0px solid #ddd;
+        }
+
+        .panel.disabled .panel-heading {
+            background-color: #f9f9f9 !important;
+
+            .media-heading {
+                color: #aabccf;
+            }
+            .media-heading + small {
+                color: #d4d8dc
+            }
+
+            .media-heading + div small {
+                color: #d4d8dc
+            }
+
+            .media-left {
+                border-color: #c2c2c2;
+
+                img {
+                    filter: contrast(0%) brightness(180%)
+                }
+            }
+        }
+
+        .vertical-border {
+            width: 1px;
+            background-color: #9fa1a2;
+            position: absolute;
+            top: 0;
+            left: 50px;
+            bottom: 0;
+        }
+
+        .rc-calendar,
+        .period-checks,
+        .DayPicker,
+        .DayPicker-Month {
+            width: 100%;
+        }
+
+        .DayPicker-Caption {
+            text-transform: uppercase;
+        }
+
+        .border-topping {
+            height: 1px;
+            background-color: #ddd;
+            margin-left: 50px;
+        }
+
+        > .panel-default {
+            border-width: 0;
+            background-color: transparent;
+            position: relative;
+
+            // &:nth-child(1) {
+            //     .media-left {
+            //         &:before {
+            //             font-family: 'hospitalIcons';
+            //             content: 'I';
+            //             font-size: 36px;
+            //             font-weight: 600;
+            //             top: 6px;
+            //             margin-top: 4px;
+            //         }
+            //     }
+            // }
+
+            .glyphicon.arrows {
+                position: absolute;
+                right: 25px;
+                top: 32px;
+                font-size: 25px;
+                color: #ddd;
+            }
+            
+            .glyphicon.glyphicon-exclamation-sign {
+                margin-right: 32px;
+                color: red;
+                position: absolute;
+                right: 25px;
+                top: 32px;
+                font-size: 25px;
+            }
+
+            .glyphicon.glyphicon-ok {
+                position: absolute;
+                right: 25px;
+                top: 32px;
+                font-size: 25px;
+                color: #ddd;
+            }
+        }
+
+
+    }
+
+    .group-button-checkin {
+        position: absolute;
+        bottom: 0;
+        padding-top: 35px;
+        background-color: #fff;
+        width: 380px;
+        text-align: center;
+        box-shadow: 0 -7px 14px 0 rgba(50, 50, 93, 0.1), 0 3px 6px 0 rgba(0, 0, 0, 0.07);
+        
+        button {
+            padding: 12px 55px;
+            margin: -22px 10px 0px 20px;
+        }
+        
+        p {
+            font-style: italic;
+            display: inline-block;
+            color: #A1A1A1;
+        }
+    }
+    @media screen and (max-width:500px) {
+        .group-button-checkin {
+            position: fixed;
+            padding-top: 35px;
+            padding-bottom: 0px;
+            text-align: center;
+            width: 100%;
+        }
+    }
+    .rc-calendar-range-part {
+        width: 100%;
+    }
+
+    .DayPicker-Day--selected:not(.DayPicker-Day--disabled):not(.DayPicker-Day--outside) {
+        border-radius: 0;
+    }
+
+    .container-date-professionals {
+        overflow-x: auto;
+        white-space: nowrap;
+        margin-bottom: 20;
+        padding: 10px 0;
+        margin-bottom: 20px;
+
+        button {
+            background-color: #6c757d;
+            border-color: #6c757d;
+            margin-right: 10px;
+            color: #fff;
+
+            &:hover {
+                background-color: #5a6268;
+            }
+
+            &.active {
+                background-color: black;
+                border-color: black;
+            }
+        }
+    }
+
+    .search-results-wrapper {
+        border: 1px solid #868689;
+        margin-top: 10px;
+        padding: 5px;
+
+        .search-results-container {
+            max-height: 218px;
+            overflow-y: scroll;
+            overflow-x: hidden;
+        }
+    }
+
+    .search-result {
+        position: relative;
+        padding: 5px;
+        padding-left: 10px;
+        padding-right: 10px;
+        background-color: #efefef;
+        border: 1px solid #868689;
+        border-bottom: 0px;
+        font-size: 12px;
+        color: #868689;
+
+        &.selected {
+            width: 100%;
+            left: 15px;
+            border: 1px solid #868689;
+            
+        }
+
+        &:not(.selected) {
+            &:hover {
+                background-color: #cedce0;
+                cursor: pointer;
+            }
+            &:first-child {
+                border-top: none;
+            }
+            &:last-child {
+                border-bottom: none;
+            }
+        }
+
+        .glyphicon.glyphicon-remove {
+            position: absolute;
+            top: 5px;
+            right: 5px;
+            color: #a3a3a5;
+        }
+    
+        p {
+            text-overflow: ellipsis;
+            white-space: nowrap;
+            overflow: hidden;
+            margin-bottom: 0;
+        }
+    
+        .col-sm-9 {
+            padding: 3px 15px 0 20px;
+        }
+    }
+
+    .select-professional {
+        max-height: 218px;
+        overflow-y: scroll;
+
+        .item {
+            display: flex;
+            background-color: #fff;
+            border-style: solid;
+            border-bottom-width: 1px;
+            border-right-width: 1px;
+            border-left-width: 1px;
+            border-top-width: 0;
+            border-color: #ddd;
+            // padding: 10px;
+            cursor: pointer;
+
+            &.active {
+                background-color: blue;
+                color: #fff;
+            }
+        }
+    }
+
+    .border-rounded {
+        position: absolute;
+        top: 15px;
+        border-radius: 50px;
+        left: 20px;
+        width: 55px;
+        height: 55px;
+        border: 1px solid #00a9d0;
+        background-color: #f3f3f2;
+        z-index: 1;
+    }
+
+    .modal-professionals {
+        background-color: #f3f3f2;
+        position: absolute;
+        top: 40px;
+        bottom: 0;
+        left: 420px;
+        right: 40px;
+        height: 85%;
+        padding: 20px;
+        overflow-y: auto;
+        .btn-primary-rounded {
+            border-radius: 6px;
+            margin-right: 5px !important;
+            margin-bottom: 5px !important;
+            border-width: 1px;
+            width: 60px;
+            border-color: #666569;
+            color: #666569;
+            font-weight: 700;
+
+            &:hover {
+                background-color: #46a1cd;
+                border-color: #46a1cd;
+                color: #fff;
+            }
+        }
+    }
+    @media screen and (max-width:500px){
+        .modal-professionals {
+            top: 68px;
+            bottom: 0px;
+            left: 0px;
+            right: 0px;
+            height: 84%;
+            padding: 38px 5px 10px 5px;
+            z-index: 999;
+        }
+    }
+    #agendamento-accordion-heading-1,
+    #agendamento-accordion-heading-2,
+    #agendamento-accordion-heading-3 {
+        position: relative;
+    }
+    #agendamento-accordion-heading-1 .vertical-border {
+        bottom: 0;
+        top: 40px;
+    }
+    #agendamento-accordion-heading-3 .vertical-border {
+        bottom: 40px;
+        top: 0;
+    }
+    #agendamento-accordion-body-3 .vertical-border {
+        top: -20px;
+    }
+    .patient-row .vertical-border {
+        display: none;
+    }
+
+    .wrapper-map {
+        width: calc(100% - 380px);
+        height: calc(100vh - 77px);
+        float: right;
+    }
+    @media screen and (max-width: 500px) {
+        .wrapper-map {
+            display: none;
+        }
+    }
+}

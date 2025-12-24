@@ -1,0 +1,87 @@
+#create-schedule-exam {
+    .wrapper-map {
+        position: relative;
+        height: calc(100vh - 45px);
+
+        .disabled-map-warning {
+            width: 270px;
+            height: 80px;
+            overflow: auto;
+            margin: auto;
+            position: absolute;
+            top: 0; left: 0; bottom: 0; right: 0;
+
+            text-align: center;
+            justify-content: center;
+            display: flex;
+            flex-direction: column;
+
+            background-color: white;
+            box-shadow: 0px 0px 10px 10px #c7c5c3;
+            font-size: 16px;
+            color: #333333;
+        }
+
+        span {
+            margin-left: 48px;
+            margin-right: 48px;
+        }
+    }
+    .exam-form-header {
+        background-color: #46a1cd;
+        padding: 10px 25px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        h1 {
+            font-size: 22px;
+            font-weight: 700;
+            color: #fff;
+            margin-top: 0;
+            margin-bottom: 0;
+        }
+
+        button {
+            background-color: transparent;
+            border: 1px solid #fff;
+            border-radius: 3px;
+            color: #fff;
+            font-weight: 700
+        }
+    }
+
+    .exam-list-buttons {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding-top: 10px;
+    }
+
+    .next-button {
+        background-color: #77339d;
+        color: white;
+
+        &:hover {
+            background-color: #8f6f9d;
+        }
+    }
+
+    .options-button {
+        background-color: #f9f9f9;
+        color: #46a1ce;
+        border: 1px solid #46a1ce;
+
+        &:hover {
+            background-color: rgb(239, 239, 239);
+        }
+    }
+
+    .exam-list-summary {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-top: 10px;
+        font-size: 12px;
+    }
+}

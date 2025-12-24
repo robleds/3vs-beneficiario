@@ -1,0 +1,208 @@
+.modal-footer {
+    text-align: center;
+}
+
+@media screen and (max-width: 500px){
+    .moveAppMain {
+        margin-left: auto !important;
+    }
+    .app-main {
+        overflow:hidden;
+    }
+}
+.app-main {
+    position: relative;
+    left: 0;
+    // margin-left: 230px;
+    min-height: 100%;
+    transition: margin-left ease-out 500ms;
+    .fa-bars {
+        padding: 5px;
+        display: none;
+    }
+    .headerAgendamento {
+        height: 60px;
+        background-color: #1366a5;
+        overflow: hidden;
+        h3 {
+            font-weight: bold;
+            color: white;
+            margin-top: 0px;
+            padding: 15px;
+        }
+        @media screen and (max-width: 500px){
+            h3 {
+                margin-left: 30px;
+            }
+        }
+    }
+    @media screen and (max-width: 500px){
+        .headerAgendamento {
+            overflow: -webkit-paged-x;
+        }
+        .fa-bars {
+            display: block;
+        }
+    }
+    .contain {
+        padding: 15px;
+        .col- {
+            padding-right:10px;
+            padding-left:10px;
+        }
+    }
+
+    .hide {
+        opacity: 0
+    }
+    .show {
+        opacity: 1
+    }
+    .Confirmado {
+        border-left: 3px solid #008a00
+    }
+    .Agendado {
+        border-left: 3px solid #0b931b
+    }
+    .Realizado {
+        border-left: 3px solid #b8a335
+    }
+    .disabled {
+        pointer-events: none;
+        cursor: default;
+        opacity: 0.6;
+    }
+    .Cards {
+        box-shadow: 2px 2px 18px -4px;
+        border-left: 3px solid red;
+        padding: 5px;
+        margin: 10px;
+        width: 47%;
+        padding-bottom: 20px;
+        color: #5a585e;
+        font-family: 'Roboto';
+
+        @media screen and (max-width: 1024px) {
+            width: 98%;
+            height: auto;
+        }
+        .topCardLeft {
+            padding-left: 0px;
+            padding-right: 0px
+        }
+        .statusPagamento {
+            float: right;
+            font-family: 'Roboto';
+            padding-right: 0px;
+            white-space: nowrap;
+            p {
+                text-align: right;
+                margin-top: 15px;
+                span {
+                    background-color: #e4e5e5;
+                    font-weight: bolder;
+                    white-space: nowrap;
+                }
+            }
+            h3 {
+                text-align: right;
+                padding-right: 0px;
+                margin-top: 0px;
+                font-weight: bolder;
+            }
+        }
+        .cardTittle {
+            font-weight: bolder;
+            margin-top: 10px;
+            height: 28px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+        .cardData {
+            font-weight: lighter;
+            font-family: 'Quicksand';
+            margin-bottom: 0px;
+        }
+        .cardHora {
+            font-family: 'Quicksand';
+            font-weight: bolder;
+            span {
+                font-size: 8px;
+                font-weight: lighter;
+                font-style: italic;
+            } 
+        }
+        .dadosCard {
+            font-size: 12px;
+            min-height: 35px;
+            button {
+                float: right;
+                &:first-child {
+                    margin-left: 10px;
+                }
+            }
+            @media screen and (max-width: 500px) {
+                button {
+                    float: initial;
+                }
+            }
+            .btn-success {
+                color: #93dac0;
+                border: 1px solid #93dac0;
+                background-color: white;
+            }
+            .btn-details {
+                color: #4545b9;
+                border: 1px solid #4545b9;
+                background-color: white;
+            }
+        }
+    }
+
+    @media (min-width: 1024px) and (max-width: 1240px){
+        .Cards {
+            .statusPagamento{
+                p {
+                    font-size: 11px;
+                }
+                h3 {
+                    font-size: 19px;
+                }
+            }
+        }
+    }
+    .nav-tabs {
+        border-bottom: none;
+        background: #dee9ef;
+        border-bottom: 1px solid #c2d8e4;
+        font-family: 'Quicksand';
+        font-weight: bold;
+
+        &:hover {
+            background-color: #c2d8e4;
+            border-bottom: 1px solid #297498
+        }
+        li {
+            a {
+                color:#388ab3;
+            }
+            .active {
+                a, a:focus, a:hover{
+                    color:#388ab3!important;
+                    cursor: default;
+                    background-color: #c2d8e4;
+                    border-bottom-color: transparent;
+                    border-top-color: transparent;
+                    border-radius: 0px;
+                    border-top: 0px solid transparent;
+                }
+            }
+            a:hover {
+                border-bottom-color: #0077af;
+                background-color: #c2d8e4;
+            }
+
+        }
+    }
+
+}

@@ -1,0 +1,31 @@
+{
+  "pacient": "Fábio Ascoli",
+  "local": "Memorial Barra",
+  "scheduleServices": [
+    {
+      "name": "Ultrassonografia Abdome Total",
+      "date": "15/04/2019",
+      "time": "10:00",
+      "doctor": "Dr. Marcio Fortes",
+      "value": "220,00"
+    },
+    {
+      "name": "Hemograma Completo",
+      "value": "30,00"
+    },
+    {
+      "name": "Urina I",
+      "value": "28,00"
+    },
+    {
+      "name": "Tomografia Computadorizada",
+      "date": "18/04/2019",
+      "time": "13:30",
+      "doctor": "Dra. Helen Lima",
+      "value": "370,00"
+    }
+  ],
+  "paymentMethod": "Cartão de Crédito, Final 2234",
+  "paymentId": "dajfajd2138423kaf34934",
+  "total": "648,00"
+}

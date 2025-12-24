@@ -1,0 +1,3 @@
+import ConfirmUnregisterDependent from './ConfirmUnregisterDependent'
+
+export default ConfirmUnregisterDependent

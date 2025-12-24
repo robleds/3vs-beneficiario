@@ -1,0 +1,108 @@
+@import 'vars';
+
+#login {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+
+    .bg-login {
+        background-image: url('./../pages/auth/image/login-bg.jpg');
+        background-size: cover;
+        filter: opacity(.7);
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: -1;
+    }
+
+    .bg-forget {
+        background-image: url('./../pages/auth/image/login-bg.jpg');
+        background-size: cover;
+        filter: opacity(.7);
+        position: fixed;
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: -1;
+    }
+
+    #wrapper-form {
+        background-color: $color-white;
+        width: 55%;
+        min-height: 580px;
+        height: 70vh;
+        margin: 0 auto;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+
+        form {
+            display: flex;
+            flex-direction: column;
+            width: 50%;
+        }
+    }
+
+    .icon-login {
+        width: 25%;
+    }
+    
+    .title-login {
+        font-size: 38px;
+        color: #48535e;
+        margin-top: 0;
+        margin-bottom: 20px;
+    }
+
+    .text-login {
+        color: #8d9aae;
+        font-size: 16px;
+        text-align: center;
+    }
+
+    .form-login {
+        margin-top: 20px
+    }
+
+    .button-login {
+        background-color: #48535e;
+        color: #fff;
+        margin-top: 5px;
+    }
+
+    .forgot-password {
+        color: #8d9aae;
+        margin-top: 30px;
+        margin-bottom: 30px;
+    }
+
+    .help-block {
+        margin-bottom: 0;
+    }
+
+    .version-text {
+        color: #aab5c5;
+    }
+
+    @media (max-width: 767px) {
+        .container {
+            width: 100%;
+        }
+        #wrapper-form {
+            width: 100%;
+
+            form {
+                width: 90%;
+            }
+        }
+        .icon-login {
+            width: 35%;
+        }
+    }
+}

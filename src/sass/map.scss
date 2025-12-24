@@ -1,0 +1,119 @@
+#wrapper-map {
+    .small-marker-label {
+        position: absolute;
+        width: 70px;
+        height: 24px;
+        bottom: 80px;
+        right: -34px;
+        text-align: center;
+        z-index: 1000;
+    
+        p {
+            span {
+                color: #77339d;
+                font-weight: bold;
+                font-size: 20px;
+                margin-left: auto;
+                margin-right: auto;
+            }
+        }
+    }
+    
+    .big-marker-label {
+        position: absolute;
+        width: 200px;
+        height: 75px;
+        bottom: 90px;
+        right: -102px;
+        padding: 5px;
+        font-size: 14px;
+        z-index: 1000;
+    
+        .big-marker-title {
+            color: #77339d;
+            font-weight: 400;
+            margin-bottom: 5px;
+    
+            span {
+                margin-right: 3px;
+                font-weight: bold;
+                font-size: 19px;
+            }
+        }
+    
+        .big-marker-description {
+            color: black;
+            font-weight: 600;
+            text-transform: capitalize;
+        }
+
+        .big-marker-container {
+            position: relative;
+            white-space: nowrap;
+
+            p {
+                margin: 0;
+                font-size: 14px;
+    
+                &:first-child {
+                    margin-bottom: 6px;
+                    color: #77339d;
+                    font-weight: bold;
+                    font-size: 20px;
+    
+                    span {
+                        font-weight: normal;
+                        font-size: 12px;
+                        margin: 0 5px 0 0;
+                    }
+                } 
+            }
+    
+            .big-marker-address {
+                font-size: 14px;
+                overflow: hidden;
+            }
+
+            .big-marker-button {
+                position: absolute;
+                right: -7px;
+                bottom: -50px;
+
+                .btn {
+                    background-color: #77339d;
+                    border-color: #77339d;
+                    color: white;
+
+                    &:hover {
+                        background-color: #8f6f9d;
+                    }
+                }
+            }
+            
+            .big-marker-corner {
+                position: absolute;
+                top: -1px;
+                right: -7px;
+                padding: 3px;
+                background-color: #77339d;
+
+                &:active {
+                    background-color: #8f6f9d;
+                }
+
+                .glyphicon {
+                    margin: auto;
+                    color: white;
+                }
+
+                .glyphicon-remove {
+                    cursor: pointer;
+                }
+            }
+        }
+
+        div {
+            padding: 0;
+        }
+    }
+}

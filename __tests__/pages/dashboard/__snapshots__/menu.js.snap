@@ -1,0 +1,169 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Dashboard : Menu Renderiza corretamente com menu não vazio 1`] = `
+<div
+  className="menu-nav"
+>
+  <ul
+    className="list"
+  >
+    <li
+      className="has-child"
+    >
+      <Connect(ConnectedLink)
+        to="/agendamento"
+      >
+        Agendamento
+      </Connect(ConnectedLink)>
+      <ul
+        className="sub-list"
+      >
+        <li>
+          <Connect(ConnectedLink)
+            to="/beneficiario"
+          >
+            Beneficiário
+          </Connect(ConnectedLink)>
+        </li>
+        <li>
+          <Connect(ConnectedLink)
+            to="/prestador"
+          >
+            Prestador
+          </Connect(ConnectedLink)>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <Connect(ConnectedLink)
+        to="/consultas"
+      >
+        Consultas
+      </Connect(ConnectedLink)>
+    </li>
+    <li>
+      <Connect(ConnectedLink)
+        to="/exames"
+      >
+        Exames
+      </Connect(ConnectedLink)>
+    </li>
+  </ul>
+</div>
+`;
+
+exports[`Dashboard : Menu Renderiza corretamente com menu vazio 1`] = `
+<div
+  className="menu-nav"
+>
+  <ul
+    className="list"
+  />
+</div>
+`;
+
+exports[`Dashboard : Menu Renderiza corretamente com tail em item filho 1`] = `
+<div
+  className="menu-nav"
+>
+  <ul
+    className="list"
+  >
+    <li
+      className="has-child loaded"
+    >
+      <Connect(ConnectedLink)
+        to="/agendamento"
+      >
+        Agendamento
+      </Connect(ConnectedLink)>
+      <ul
+        className="sub-list"
+      >
+        <li
+          className="loaded"
+        >
+          <Connect(ConnectedLink)
+            to="/beneficiario"
+          >
+            Beneficiário
+          </Connect(ConnectedLink)>
+        </li>
+        <li>
+          <Connect(ConnectedLink)
+            to="/prestador"
+          >
+            Prestador
+          </Connect(ConnectedLink)>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <Connect(ConnectedLink)
+        to="/consultas"
+      >
+        Consultas
+      </Connect(ConnectedLink)>
+    </li>
+    <li>
+      <Connect(ConnectedLink)
+        to="/exames"
+      >
+        Exames
+      </Connect(ConnectedLink)>
+    </li>
+  </ul>
+</div>
+`;
+
+exports[`Dashboard : Menu Renderiza corretamente com tail em item pai 1`] = `
+<div
+  className="menu-nav"
+>
+  <ul
+    className="list"
+  >
+    <li
+      className="has-child loaded"
+    >
+      <Connect(ConnectedLink)
+        to="/agendamento"
+      >
+        Agendamento
+      </Connect(ConnectedLink)>
+      <ul
+        className="sub-list"
+      >
+        <li>
+          <Connect(ConnectedLink)
+            to="/beneficiario"
+          >
+            Beneficiário
+          </Connect(ConnectedLink)>
+        </li>
+        <li>
+          <Connect(ConnectedLink)
+            to="/prestador"
+          >
+            Prestador
+          </Connect(ConnectedLink)>
+        </li>
+      </ul>
+    </li>
+    <li>
+      <Connect(ConnectedLink)
+        to="/consultas"
+      >
+        Consultas
+      </Connect(ConnectedLink)>
+    </li>
+    <li>
+      <Connect(ConnectedLink)
+        to="/exames"
+      >
+        Exames
+      </Connect(ConnectedLink)>
+    </li>
+  </ul>
+</div>
+`;

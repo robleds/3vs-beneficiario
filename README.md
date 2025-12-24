@@ -1,4 +1,4 @@
-# 3VS Beneficiário
+# healthcare-beneficiary-portal
 
 Aplicação web para beneficiários do sistema 3VS desenvolvida com React e Redux.
 
@@ -26,8 +26,8 @@ Plataforma web que permite aos beneficiários acessar e gerenciar seus benefíci
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/SEU-USUARIO/3vs-beneficiario.git
-cd 3vs-beneficiario
+git clone https://github.com/SEU-USUARIO/healthcare-beneficiary-portal.git
+cd healthcare-beneficiary-portal
 ```
 
 2. Instale as dependências:
